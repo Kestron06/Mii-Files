@@ -1,0 +1,1 @@
+\main\romfs\common\mii_data\
